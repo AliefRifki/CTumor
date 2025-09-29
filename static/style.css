@@ -1,0 +1,164 @@
+/* Justin, Alief, Amadeo */
+body {
+    font-family: "Outfit", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffb732;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.maincontainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.maintitle {
+    font-family: "Outfit", sans-serif;
+    letter-spacing: 40px;
+    margin-bottom: 20px;
+    margin-top: 40px;
+}
+
+.container1 {
+    text-align: center;
+    width: 800px;
+    max-width: 800px;
+    background-color: #ff9933;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    color: white;
+    position: relative;
+}
+
+.container2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 800px;
+    max-width: 800px;
+    background-color: #ff9933;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    color: white;
+    position: relative;
+}
+
+h1 {
+    letter-spacing: 0px;
+    margin-bottom: 20px;
+    color: white;
+    font-size: 40px;
+}
+
+.upload-box {
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background: #ffcc66;
+    max-width: 400px;
+    color: white;
+    font-weight: bold;
+}
+
+.upload-box button {
+    background-color: white;
+    color: #ff9933;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.upload-box button:hover {
+    background-color: #ffd699;
+    color: #ff9933;
+    transition: 0.3s ease;
+}
+
+.upload-box input {
+    margin-top: 10px;
+}
+
+.result-section {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    background-color: #ffcc66;
+    border-radius: 10px;
+    padding: 20px;
+    width: 500px;
+}
+
+img {
+    display: block;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto 20px auto;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+.result {
+    font-size: 23px;
+    font-weight: bold;
+    color: white;
+}
+
+footer {
+    color: white;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+@media (max-width: 768px) {
+    .container1,
+    .container2 {
+        width: 150%;
+        padding: 15px;
+    }
+
+    .result-section {
+        width: 90%;
+        padding: 15px;
+    }
+
+    img {
+        max-width: 800px;
+    }
+
+    h1 {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container1,
+    .container2 {
+        width: 80%;
+        padding: 15px;
+    }
+
+    .result-section {
+        width: 80%;
+        padding: 15px;
+    }
+
+    img {
+        max-width: 200px;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+}
